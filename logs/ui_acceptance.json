@@ -1,0 +1,77 @@
+{
+  "http": {
+    "/api/health": 200,
+    "/api/devices/summary": 200,
+    "/api/analysis/test-records": 200,
+    "/": 200
+  },
+  "errors": [],
+  "screenshots": {
+    "01_device_library.png": {
+      "size": [
+        1536,
+        1406
+      ],
+      "bytes": 156827,
+      "sha256": "80d1fa9fe598201bfd9b60d4b053d03d5b0c7127e59f91c013e163db63a8fbfe"
+    },
+    "02_parameter_check.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 113356,
+      "sha256": "763dfe89ee728e8f788e4a9d6922efdc73e3d0d4b698307f96ac74a546a5b3c0"
+    },
+    "03_waveform_analysis.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 104104,
+      "sha256": "2496395a89a2442b4eadfd2206d70110a93d97a6109d686842fdcf500923d89d"
+    },
+    "04_overview.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 104416,
+      "sha256": "9f19451f5f95fcd965f89b3ce482a5c5d994c5584b42ca90b2e2b579d16affa8"
+    },
+    "05_diagnosis.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 117074,
+      "sha256": "2a136678446b0d94fcc6470cd23e0ccc2aa8afe4f2595b99ac6fdb18dc003447"
+    }
+  },
+  "browser": "157.0.8103.51",
+  "demo": "模拟演示 · 参数超限 · 建议复核\nVth 偏差　0.30 V / 8.57%",
+  "summary": {
+    "device_count": 39,
+    "parameter_count": 312,
+    "completeness": 1.0,
+    "logs": {
+      "success": 117,
+      "failed": 1,
+      "skipped": 0,
+      "total": 118
+    },
+    "robots": {
+      "url": "https://toshiba.semicon-storage.com/robots.txt",
+      "checked_at": "2026-12-14T01:58:28.224625+00:00",
+      "http_status": 403,
+      "user_agent": "PowerDeviceResearch/1.0",
+      "allow": null,
+      "disallow": null,
+      "crawl_delay": null,
+      "permitted": false,
+      "reason": "Access Denied. Rules unknown. Direct HTTP crawl stopped. No retries, redirects, proxies or agent changes. Indexed official text extracts are offline inputs only.",
+      "response": "logs/robots.txt"
+    }
+  },
+  "port_released": true
+}

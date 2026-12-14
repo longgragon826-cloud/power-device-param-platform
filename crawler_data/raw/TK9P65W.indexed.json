@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9P65W.html",
+  "title": "TK9P65W | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9P65W.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:02:08.133Z",
+  "rows": [
+    "L183: Toshiba Package Name  | 【65†DPAK】",
+    "L205: Drain-Source voltage  | V_{DSS}  | 650  | V",
+    "L206: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L207: Drain current  | I_{D}  | 9.3  | A",
+    "L208: Power Dissipation  | P_{D}  | 80  | W",
+    "L212: Gate threshold voltage (Max)  | V_{th}  | -  | 3.5  | V",
+    "L213: Gate threshold voltage (Min)  | V_{th}  | -  | 2.5  | V",
+    "L214: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 560  | mΩ",
+    "L215: Input capacitance (Typ.)  | C_{iss}  | -  | 700  | pF",
+    "L216: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 20  | nC",
+    "L253: Data sheet [Input] 【18†TK9P65W Data sheet/English】 【71†Image: PDF】PDF: 398KB",
+    "L254: ",
+    "L255: Dec,2015 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=15586&prodName=TK9P65W"
+}

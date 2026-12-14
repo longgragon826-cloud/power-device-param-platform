@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK28V65W5.html",
+  "title": "TK28V65W5 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK28V65W5.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:02:08.133Z",
+  "rows": [
+    "L191: Toshiba Package Name  | 【67†DFN 8×8】",
+    "L213: Drain-Source voltage  | V_{DSS}  | 650  | V",
+    "L214: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L215: Drain current  | I_{D}  | 27.6  | A",
+    "L216: Power Dissipation  | P_{D}  | 240  | W",
+    "L220: Gate threshold voltage (Max)  | V_{th}  | -  | 4.5  | V",
+    "L221: Gate threshold voltage (Min)  | V_{th}  | -  | 3.0  | V",
+    "L222: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 140  | mΩ",
+    "L223: Input capacitance (Typ.)  | C_{iss}  | -  | 3000  | pF",
+    "L224: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 90  | nC",
+    "L261: Data sheet [Input] 【18†TK28V65W5 Data sheet/English】 【73†Image: PDF】PDF: 294KB",
+    "L262: ",
+    "L263: Aug,2016 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=52955&prodName=TK28V65W5"
+}

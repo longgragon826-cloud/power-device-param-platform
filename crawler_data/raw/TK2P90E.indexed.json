@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK2P90E.html",
+  "title": "TK2P90E | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK2P90E.html)",
+  "indexed": "3 months ago",
+  "retrieved_at": "2026-12-14T02:01:06.052Z",
+  "rows": [
+    "L175: Toshiba Package Name  | 【60†DPAK】",
+    "L194: Drain-Source voltage  | V_{DSS}  | 900  | V",
+    "L195: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L196: Drain current  | I_{D}  | 2.0  | A",
+    "L197: Power Dissipation  | P_{D}  | 80  | W",
+    "L201: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L202: Gate threshold voltage (Min)  | V_{th}  | -  | 2.5  | V",
+    "L203: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 5.9  | Ω",
+    "L204: Input capacitance (Typ.)  | C_{iss}  | -  | 500  | pF",
+    "L205: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 12  | nC",
+    "L231: Data sheet [Input] 【17†TK2P90E Data sheet/English】 【64†Image: PDF】PDF: 350KB",
+    "L232: ",
+    "L233: Sep,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14694&prodName=TK2P90E"
+}

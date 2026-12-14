@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK8A50DA.html",
+  "title": "TK8A50DA | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK8A50DA.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:02:04.026Z",
+  "rows": [
+    "L168: Toshiba Package Name  | 【58†TO-220SIS】",
+    "L187: Drain-Source voltage  | V_{DSS}  | 500  | V",
+    "L188: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L189: Drain current  | I_{D}  | 7.5  | A",
+    "L190: Power Dissipation  | P_{D}  | 35  | W",
+    "L195: Gate threshold voltage (Max)  | V_{th}  | -  | 4.4  | V",
+    "L196: Gate threshold voltage (Min)  | V_{th}  | -  | 2.4  | V",
+    "L197: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 1.04  | Ω",
+    "L198: Input capacitance (Typ.)  | C_{iss}  | -  | 700  | pF",
+    "L199: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 16  | nC",
+    "L223: Data sheet [Input] 【17†TK8A50DA Data sheet/English】 【62†Image: PDF】PDF: 208KB",
+    "L224: ",
+    "L225: Nov,2013 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=2399&prodName=TK8A50DA"
+}

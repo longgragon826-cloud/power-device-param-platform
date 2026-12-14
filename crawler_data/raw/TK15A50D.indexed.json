@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK15A50D.html",
+  "title": "TK15A50D | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK15A50D.html)",
+  "indexed": "3 months ago",
+  "retrieved_at": "2026-12-14T02:00:46.996Z",
+  "rows": [
+    "L184: Toshiba Package Name  | 【62†TO-220SIS】",
+    "L203: Drain-Source voltage  | V_{DSS}  | 500  | V",
+    "L204: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L205: Drain current  | I_{D}  | 15  | A",
+    "L206: Power Dissipation  | P_{D}  | 50  | W",
+    "L211: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L212: Gate threshold voltage (Min)  | V_{th}  | -  | 2.0  | V",
+    "L213: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 300  | mΩ",
+    "L214: Input capacitance (Typ.)  | C_{iss}  | -  | 2300  | pF",
+    "L215: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 40  | nC",
+    "L239: Data sheet [Input] 【17†TK15A50D Data sheet/English】 【66†Image: PDF】PDF: 216KB",
+    "L240: ",
+    "L241: Nov,2013 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=12219&prodName=TK15A50D"
+}

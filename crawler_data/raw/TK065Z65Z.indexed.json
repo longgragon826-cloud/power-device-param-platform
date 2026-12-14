@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK065Z65Z.html",
+  "title": "TK065Z65Z | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK065Z65Z.html)",
+  "indexed": "2 months ago",
+  "retrieved_at": "2026-12-14T02:00:27.867Z",
+  "rows": [
+    "L193: Toshiba Package Name  | 【68†TO-247-4L】",
+    "L214: Drain-Source voltage  | V_{DSS}  | 650  | V",
+    "L215: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L216: Drain current  | I_{D}  | 38  | A",
+    "L217: Power Dissipation  | P_{D}  | 270  | W",
+    "L221: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L222: Gate threshold voltage (Min)  | V_{th}  | -  | 3.0  | V",
+    "L223: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 65  | mΩ",
+    "L224: Input capacitance (Typ.)  | C_{iss}  | -  | 3650  | pF",
+    "L225: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 62  | nC",
+    "L263: Data sheet [Input] 【18†TK065Z65Z Data sheet/English】 【74†Image: PDF】PDF: 541KB",
+    "L264: ",
+    "L265: Sep,2025 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=63664&prodName=TK065Z65Z"
+}

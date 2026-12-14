@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK10J80E.html",
+  "title": "TK10J80E | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK10J80E.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:02:04.026Z",
+  "rows": [
+    "L184: Toshiba Package Name  | 【62†TO-3P(N)】",
+    "L203: Drain-Source voltage  | V_{DSS}  | 800  | V",
+    "L204: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L205: Drain current  | I_{D}  | 10  | A",
+    "L206: Power Dissipation  | P_{D}  | 250  | W",
+    "L210: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L211: Gate threshold voltage (Min)  | V_{th}  | -  | 2.5  | V",
+    "L212: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 1.0  | Ω",
+    "L213: Input capacitance (Typ.)  | C_{iss}  | -  | 2000  | pF",
+    "L214: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 46  | nC",
+    "L240: Data sheet [Input] 【17†TK10J80E Data sheet/English】 【66†Image: PDF】PDF: 250KB",
+    "L241: ",
+    "L242: Feb,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14047&prodName=TK10J80E"
+}

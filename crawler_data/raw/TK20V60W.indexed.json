@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK20V60W.html",
+  "title": "TK20V60W | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK20V60W.html)",
+  "indexed": "2 months ago",
+  "retrieved_at": "2026-12-14T02:00:55.494Z",
+  "rows": [
+    "L195: Toshiba Package Name  | 【68†DFN 8×8】",
+    "L217: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L218: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L219: Drain current  | I_{D}  | 20  | A",
+    "L220: Power Dissipation  | P_{D}  | 156  | W",
+    "L224: Gate threshold voltage (Max)  | V_{th}  | -  | 3.7  | V",
+    "L225: Gate threshold voltage (Min)  | V_{th}  | -  | 2.7  | V",
+    "L226: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 170  | mΩ",
+    "L227: Input capacitance (Typ.)  | C_{iss}  | -  | 1680  | pF",
+    "L228: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 48  | nC",
+    "L265: Data sheet [Input] 【18†TK20V60W Data sheet/English】 【74†Image: PDF】PDF: 244KB",
+    "L266: ",
+    "L267: Feb,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14218&prodName=TK20V60W"
+}

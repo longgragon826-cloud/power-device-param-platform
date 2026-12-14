@@ -1,0 +1,231 @@
+{
+ "source": "Public search index of official Toshiba AP English product pages. No origin HTTP status available. First two pages examined separately. found=false indicates missing table in initial excerpt; all nine recovered by section lookup.",
+ "pilots": [
+  "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK20A25D.html",
+  "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK080N60Z1.html"
+ ],
+ "initial_windows": [
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK10Q60W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:19.587Z",
+   "group_ms": 3169
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK6Q60W.html",
+   "found": false,
+   "at": "2026-12-14T02:00:19.588Z",
+   "group_ms": 3170
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK370A60F.html",
+   "found": false,
+   "at": "2026-12-14T02:00:19.588Z",
+   "group_ms": 3170
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK750A60F.html",
+   "found": true,
+   "at": "2026-12-14T02:00:23.739Z",
+   "group_ms": 2892
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK7P60W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:23.739Z",
+   "group_ms": 2892
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK7P60W5.html",
+   "found": false,
+   "at": "2026-12-14T02:00:23.739Z",
+   "group_ms": 2892
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK065N65Z.html",
+   "found": true,
+   "at": "2026-12-14T02:00:27.867Z",
+   "group_ms": 2867
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK065U65Z.html",
+   "found": true,
+   "at": "2026-12-14T02:00:27.867Z",
+   "group_ms": 2867
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK065Z65Z.html",
+   "found": true,
+   "at": "2026-12-14T02:00:27.867Z",
+   "group_ms": 2867
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK650A60F.html",
+   "found": true,
+   "at": "2026-12-14T02:00:32.068Z",
+   "group_ms": 2937
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK11P65W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:32.068Z",
+   "group_ms": 2937
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK8P65W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:32.068Z",
+   "group_ms": 2937
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK14G65W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:38.047Z",
+   "group_ms": 4718
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK4P55DA.html",
+   "found": true,
+   "at": "2026-12-14T02:00:38.047Z",
+   "group_ms": 4718
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK040N60Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:00:38.047Z",
+   "group_ms": 4718
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK055N60Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:00:42.593Z",
+   "group_ms": 3288
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK095V65Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:00:42.593Z",
+   "group_ms": 3288
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK25E60X5.html",
+   "found": false,
+   "at": "2026-12-14T02:00:42.593Z",
+   "group_ms": 3288
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK13P25D.html",
+   "found": true,
+   "at": "2026-12-14T02:00:46.996Z",
+   "group_ms": 3144
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK15A50D.html",
+   "found": true,
+   "at": "2026-12-14T02:00:46.996Z",
+   "group_ms": 3144
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK8A25DA.html",
+   "found": true,
+   "at": "2026-12-14T02:00:46.996Z",
+   "group_ms": 3144
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK25A20D.html",
+   "found": true,
+   "at": "2026-12-14T02:00:51.007Z",
+   "group_ms": 2756
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK8P25DA.html",
+   "found": true,
+   "at": "2026-12-14T02:00:51.007Z",
+   "group_ms": 2756
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK8A50DA.html",
+   "found": false,
+   "at": "2026-12-14T02:00:51.007Z",
+   "group_ms": 2756
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK10J80E.html",
+   "found": false,
+   "at": "2026-12-14T02:00:55.499Z",
+   "group_ms": 3230
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK20V60W.html",
+   "found": true,
+   "at": "2026-12-14T02:00:55.499Z",
+   "group_ms": 3230
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK28V65W5.html",
+   "found": false,
+   "at": "2026-12-14T02:00:55.499Z",
+   "group_ms": 3230
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9A90E.html",
+   "found": true,
+   "at": "2026-12-14T02:01:00.330Z",
+   "group_ms": 3567
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK095A65Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:01:00.330Z",
+   "group_ms": 3567
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9P65W.html",
+   "found": false,
+   "at": "2026-12-14T02:01:00.330Z",
+   "group_ms": 3567
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK2P90E.html",
+   "found": true,
+   "at": "2026-12-14T02:01:06.053Z",
+   "group_ms": 4464
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK095N65Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:01:06.053Z",
+   "group_ms": 4464
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK042Z65Z5.html",
+   "found": true,
+   "at": "2026-12-14T02:01:06.053Z",
+   "group_ms": 4464
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100E08N1.html",
+   "found": true,
+   "at": "2026-12-14T02:01:10.713Z",
+   "group_ms": 3398
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100A08N1.html",
+   "found": true,
+   "at": "2026-12-14T02:01:10.713Z",
+   "group_ms": 3398
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100S04N1L.html",
+   "found": false,
+   "at": "2026-12-14T02:01:10.713Z",
+   "group_ms": 3398
+  },
+  {
+   "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK100L60W.html",
+   "found": true,
+   "at": "2026-12-14T02:01:15.050Z",
+   "group_ms": 3075
+  }
+ ]
+}

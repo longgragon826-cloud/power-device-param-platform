@@ -1,0 +1,23 @@
+{
+  "part_number": "TK20A25D",
+  "matched_device_id": 1,
+  "status": "warning",
+  "reason": "simulated_demo",
+  "checks": {
+    "vth": {
+      "measured_v": 3.8,
+      "reference_min_v": 1.5,
+      "reference_max_v": 3.5,
+      "passed": false,
+      "deviation_v": 0.3,
+      "deviation_percent": 8.571428571428566,
+      "test_condition": "VDS = 10 V, ID = 1 mA, Ta = 25 °C",
+      "note": "参数超限建议复核，不等于确定故障。"
+    }
+  },
+  "inconclusive_parameters": [],
+  "out_of_range_parameters": [
+    "vth"
+  ],
+  "message": "模拟测试输入（simulated_demo）。参数超限建议复核，不等于确定故障。"
+}

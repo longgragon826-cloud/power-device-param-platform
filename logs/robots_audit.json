@@ -1,0 +1,12 @@
+{
+  "url": "https://toshiba.semicon-storage.com/robots.txt",
+  "checked_at": "2026-12-14T01:58:28.224625+00:00",
+  "http_status": 403,
+  "user_agent": "PowerDeviceResearch/1.0",
+  "allow": null,
+  "disallow": null,
+  "crawl_delay": null,
+  "permitted": false,
+  "reason": "Access Denied. Rules unknown. Direct HTTP crawl stopped. No retries, redirects, proxies or agent changes. Indexed official text extracts are offline inputs only.",
+  "response": "logs/robots.txt"
+}

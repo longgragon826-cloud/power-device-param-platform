@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9A90E.html",
+  "title": "TK9A90E | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK9A90E.html)",
+  "indexed": "last month",
+  "retrieved_at": "2026-12-14T02:01:00.330Z",
+  "rows": [
+    "L175: Toshiba Package Name  | 【60†TO-220SIS】",
+    "L194: Drain-Source voltage  | V_{DSS}  | 900  | V",
+    "L195: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L196: Drain current  | I_{D}  | 9.0  | A",
+    "L197: Power Dissipation  | P_{D}  | 50  | W",
+    "L201: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L202: Gate threshold voltage (Min)  | V_{th}  | -  | 2.5  | V",
+    "L203: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 1.3  | Ω",
+    "L204: Input capacitance (Typ.)  | C_{iss}  | -  | 2000  | pF",
+    "L205: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 46  | nC",
+    "L231: Data sheet [Input] 【17†TK9A90E Data sheet/English】 【64†Image: PDF】PDF: 249KB",
+    "L232: ",
+    "L233: Mar,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14236&prodName=TK9A90E"
+}

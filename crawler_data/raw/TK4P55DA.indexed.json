@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK4P55DA.html",
+  "title": "TK4P55DA | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK4P55DA.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:00:38.047Z",
+  "rows": [
+    "L168: Toshiba Package Name  | 【58†DPAK】",
+    "L187: Drain-Source voltage  | V_{DSS}  | 550  | V",
+    "L188: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L189: Drain current  | I_{D}  | 3.5  | A",
+    "L190: Power Dissipation  | P_{D}  | 80  | W",
+    "L194: Gate threshold voltage (Max)  | V_{th}  | -  | 4.4  | V",
+    "L195: Gate threshold voltage (Min)  | V_{th}  | -  | 2.4  | V",
+    "L196: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 2.45  | Ω",
+    "L197: Input capacitance (Typ.)  | C_{iss}  | -  | 380  | pF",
+    "L198: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 9.0  | nC",
+    "L224: Data sheet [Input] 【17†TK4P55DA Data sheet/English】 【62†Image: PDF】PDF: 848KB",
+    "L225: ",
+    "L226: Mar,2015 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=2174&prodName=TK4P55DA"
+}

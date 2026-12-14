@@ -1,0 +1,137 @@
+{'/api/health': 200, '/api/devices/summary': 200, '/api/analysis/test-records': 200, '/': 200}
+TK20A25D 250.0 20.0 45.0 1.5 3.5 0.1 2550.0 55.0
+TK080N60Z1 600.0 30.0 211.0 3.0 4.0 0.08 2510.0 43.0
+TK10Q60W 600.0 9.7 80.0 2.7 3.7 0.43 700.0 20.0
+TK750A60F 600.0 10.0 40.0 2.0 4.0 0.75 1130.0 30.0
+TK7P60W 600.0 7.0 60.0 2.7 3.7 0.6 490.0 15.0
+TK065N65Z 650.0 38.0 270.0 3.0 4.0 0.065 3650.0 62.0
+TK065U65Z 650.0 38.0 270.0 3.0 4.0 0.065 3650.0 62.0
+TK065Z65Z 650.0 38.0 270.0 3.0 4.0 0.065 3650.0 62.0
+TK650A60F 600.0 11.0 45.0 2.0 4.0 0.65 1320.0 34.0
+TK11P65W 650.0 11.1 100.0 2.5 3.5 0.44 890.0 25.0
+TK8P65W 650.0 7.8 80.0 2.5 3.5 0.67 570.0 16.0
+TK14G65W 650.0 13.7 130.0 2.5 3.5 0.25 1300.0 35.0
+TK4P55DA 550.0 3.5 80.0 2.4 4.4 2.45 380.0 9.0
+TK040N60Z5 600.0 51.0 297.0 3.5 4.5 0.04 5340.0 93.0
+TK055N60Z5 600.0 40.0 270.0 3.5 4.5 0.055 3750.0 66.0
+TK095V65Z5 650.0 28.0 230.0 3.5 4.5 0.095 2880.0 50.0
+TK13P25D 250.0 13.0 96.0 1.5 3.5 0.25 1100.0 25.0
+TK15A50D 500.0 15.0 50.0 2.0 4.0 0.3 2300.0 40.0
+TK8A25DA 250.0 7.5 30.0 1.5 3.5 0.5 550.0 16.0
+TK25A20D 200.0 25.0 45.0 1.5 3.5 0.07 2550.0 60.0
+TK8P25DA 250.0 7.5 55.0 1.5 3.5 0.5 550.0 16.0
+TK20V60W 600.0 20.0 156.0 2.7 3.7 0.17 1680.0 48.0
+TK9A90E 900.0 9.0 50.0 2.5 4.0 1.3 2000.0 46.0
+TK095A65Z5 650.0 29.0 45.0 3.5 4.5 0.095 2880.0 50.0
+TK2P90E 900.0 2.0 80.0 2.5 4.0 5.9 500.0 12.0
+TK095N65Z5 650.0 29.0 230.0 3.5 4.5 0.095 2880.0 50.0
+TK042Z65Z5 650.0 55.0 360.0 3.5 4.5 0.042 6280.0 105.0
+TK100E08N1 80.0 214.0 255.0 2.0 4.0 0.0032 9000.0 130.0
+TK100A08N1 80.0 214.0 45.0 2.0 4.0 0.0032 9000.0 130.0
+TK100L60W 600.0 100.0 797.0 2.7 3.7 0.018 15000.0 360.0
+TK6Q60W 600.0 6.2 60.0 2.7 3.7 0.82 390.0 12.0
+TK370A60F 600.0 15.0 45.0 2.0 4.0 0.37 2200.0 55.0
+TK7P60W5 600.0 7.0 60.0 3.0 4.5 0.67 490.0 16.0
+TK25E60X5 600.0 25.0 180.0 3.0 4.5 0.14 2400.0 60.0
+TK8A50DA 500.0 7.5 35.0 2.4 4.4 1.04 700.0 16.0
+TK10J80E 800.0 10.0 250.0 2.5 4.0 1.0 2000.0 46.0
+TK28V65W5 650.0 27.6 240.0 3.0 4.5 0.14 3000.0 90.0
+TK9P65W 650.0 9.3 80.0 2.5 3.5 0.56 700.0 20.0
+TK100S04N1L 40.0 100.0 180.0 1.5 2.5 0.0023 5490.0 76.0
+{
+  "http": {
+    "/api/health": 200,
+    "/api/devices/summary": 200,
+    "/api/analysis/test-records": 200,
+    "/": 200
+  },
+  "errors": [],
+  "screenshots": {
+    "01_device_library.png": {
+      "size": [
+        1536,
+        1406
+      ],
+      "bytes": 156282,
+      "sha256": "31e3dc47cc0b914a0c80ffb3962440e6837887ffdf01e97aa703128d46b31888"
+    },
+    "02_parameter_check.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 97790,
+      "sha256": "e2a924bf37a940341ecd3d6bdb6879ebf2d683e3936d6b4016daa681f444a034"
+    },
+    "03_waveform_analysis.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 103249,
+      "sha256": "d7d71c0573e7d77c936b2ec754bfc1f22efb7dcb07e11f3fedccc008ee4dd053"
+    },
+    "04_overview.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 127953,
+      "sha256": "62b669140b4d774518d8c417658f7f4888f44170428efa04631f1fd610b3f955"
+    },
+    "05_diagnosis.png": {
+      "size": [
+        1536,
+        980
+      ],
+      "bytes": 116283,
+      "sha256": "b359db212b3dedcaaf5970ba1d9ad6af6a50ca19208802964c67bd19a042250f"
+    }
+  },
+  "browser": "157.0.8103.51",
+  "run": {
+    "mode": "indexed",
+    "imported": 39,
+    "success": 39,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": false,
+    "robots": {
+      "url": "https://toshiba.semicon-storage.com/robots.txt",
+      "checked_at": "2026-12-14T01:58:28.224625+00:00",
+      "http_status": 403,
+      "user_agent": "PowerDeviceResearch/1.0",
+      "allow": null,
+      "disallow": null,
+      "crawl_delay": null,
+      "permitted": false,
+      "reason": "Access Denied. Rules unknown. Direct HTTP crawl stopped. No retries, redirects, proxies or agent changes. Indexed official text extracts are offline inputs only.",
+      "response": "logs/robots.txt"
+    }
+  },
+  "demo": "模拟演示 · 参数超限 · 建议复核\nVth 偏差　0.30 V / 8.57%",
+  "summary": {
+    "device_count": 39,
+    "parameter_count": 312,
+    "completeness": 1.0,
+    "logs": {
+      "success": 117,
+      "failed": 1,
+      "skipped": 0,
+      "total": 118
+    },
+    "robots": {
+      "url": "https://toshiba.semicon-storage.com/robots.txt",
+      "checked_at": "2026-12-14T01:58:28.224625+00:00",
+      "http_status": 403,
+      "user_agent": "PowerDeviceResearch/1.0",
+      "allow": null,
+      "disallow": null,
+      "crawl_delay": null,
+      "permitted": false,
+      "reason": "Access Denied. Rules unknown. Direct HTTP crawl stopped. No retries, redirects, proxies or agent changes. Indexed official text extracts are offline inputs only.",
+      "response": "logs/robots.txt"
+    }
+  },
+  "port_released": true
+}

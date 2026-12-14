@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK8P25DA.html",
+  "title": "TK8P25DA | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK8P25DA.html)",
+  "indexed": "2 months ago",
+  "retrieved_at": "2026-12-14T02:00:51.005Z",
+  "rows": [
+    "L175: Toshiba Package Name  | 【60†DPAK】",
+    "L194: Drain-Source voltage  | V_{DSS}  | 250  | V",
+    "L195: Gate-Source voltage  | V_{GSS}  | +/-20  | V",
+    "L196: Drain current  | I_{D}  | 7.5  | A",
+    "L197: Power Dissipation  | P_{D}  | 55  | W",
+    "L201: Gate threshold voltage (Max)  | V_{th}  | -  | 3.5  | V",
+    "L202: Gate threshold voltage (Min)  | V_{th}  | -  | 1.5  | V",
+    "L203: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 500  | mΩ",
+    "L204: Input capacitance (Typ.)  | C_{iss}  | -  | 550  | pF",
+    "L205: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 16  | nC",
+    "L231: Data sheet [Input] 【17†TK8P25DA Data sheet/English】 【64†Image: PDF】PDF: 306KB",
+    "L232: ",
+    "L233: Aug,2015 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=8357&prodName=TK8P25DA"
+}

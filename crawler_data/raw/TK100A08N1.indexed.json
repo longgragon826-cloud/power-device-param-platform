@@ -1,0 +1,19 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100A08N1.html",
+  "title": "TK100A08N1 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100A08N1.html)",
+  "indexed": "last month",
+  "retrieved_at": "2026-12-14T02:01:10.713Z",
+  "rows": [
+    "L188: Toshiba Package Name  | 【64†TO-220SIS】",
+    "L207: Drain-Source voltage  | V_{DSS}  | 80  | V",
+    "L208: Gate-Source voltage  | V_{GSS}  | +/-20  | V",
+    "L209: Drain current  | I_{D}  | 214  | A",
+    "L210: Power Dissipation  | P_{D}  | 45  | W",
+    "L214: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L215: Gate threshold voltage (Min)  | V_{th}  | -  | 2.0  | V",
+    "L216: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 3.2  | mΩ",
+    "L217: Input capacitance (Typ.)  | C_{iss}  | -  | 9000  | pF",
+    "L218: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 130  | nC"
+  ],
+  "datasheet_url": null
+}

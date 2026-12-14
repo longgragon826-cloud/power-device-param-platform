@@ -1,0 +1,100 @@
+{
+  "counts": {
+    "devices": 39,
+    "device_parameters": 312,
+    "parameter_history": 0,
+    "crawl_logs": 118,
+    "test_records": 45
+  },
+  "parameters": {
+    "vds_max": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "id_max": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "pd_max": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "vth_min": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "vth_max": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "rds_on_max": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "ciss_typ": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "qg_typ": {
+      "present": 39,
+      "missing": 0,
+      "valid": 39,
+      "completeness": 1.0,
+      "missing_rate": 0.0,
+      "pass_rate": 1.0
+    }
+  },
+  "inverted_thresholds": 0,
+  "indexed_parameters_reconciled": 312,
+  "datasheet_links": 38,
+  "document_dates": 38,
+  "inventory": {
+    "n_devices": 45,
+    "n_csvs_validated": 135,
+    "expected_points_per_csv": 200,
+    "cohort_counts": {
+      "new_igbt": 20,
+      "new_mosfet": 20,
+      "aged_mosfet": 5
+    }
+  },
+  "models": {
+    "IRG4BC30K": 20,
+    "IRF520Npbf": 20,
+    "F520": 5
+  },
+  "status": {
+    "unverifiable": 45
+  },
+  "reasons": {
+    "model_not_in_database": 45
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK370A60F.html",
+  "title": "TK370A60F | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK370A60F.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:01:55.454Z",
+  "rows": [
+    "L180: Toshiba Package Name  | 【61†TO-220SIS】",
+    "L199: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L200: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L201: Drain current  | I_{D}  | 15  | A",
+    "L202: Power Dissipation  | P_{D}  | 45  | W",
+    "L206: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L207: Gate threshold voltage (Min)  | V_{th}  | -  | 2.0  | V",
+    "L208: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 370  | mΩ",
+    "L209: Input capacitance (Typ.)  | C_{iss}  | -  | 2200  | pF",
+    "L210: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 55  | nC",
+    "L236: Data sheet [Input] 【17†TK370A60F Data sheet/English】 【65†Image: PDF】PDF: 426KB",
+    "L237: ",
+    "L238: Nov,2018 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=63651&prodName=TK370A60F"
+}

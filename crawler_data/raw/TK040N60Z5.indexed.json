@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK040N60Z5.html",
+  "title": "TK040N60Z5 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK040N60Z5.html)",
+  "indexed": "2 months ago",
+  "retrieved_at": "2026-12-14T02:00:38.047Z",
+  "rows": [
+    "L193: Toshiba Package Name  | 【67†TO-247】",
+    "L211: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L212: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L213: Drain current  | I_{D}  | 51  | A",
+    "L214: Power Dissipation  | P_{D}  | 297  | W",
+    "L218: Gate threshold voltage (Max)  | V_{th}  | -  | 4.5  | V",
+    "L219: Gate threshold voltage (Min)  | V_{th}  | -  | 3.5  | V",
+    "L220: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 40  | mΩ",
+    "L221: Input capacitance (Typ.)  | C_{iss}  | -  | 5340  | pF",
+    "L222: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 93  | nC",
+    "L259: Data sheet [Input] 【18†TK040N60Z5 Data sheet/English】 【72†Image: PDF】PDF: 646KB",
+    "L260: ",
+    "L261: Dec,2025 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=166713&prodName=TK040N60Z5"
+}

@@ -1,0 +1,23 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100S04N1L.html",
+  "title": "TK100S04N1L | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK100S04N1L.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:02:12.102Z",
+  "rows": [
+    "L194: Toshiba Package Name  | 【67†DPAK+】",
+    "L216: Drain-Source voltage  | V_{DSS}  | 40  | V",
+    "L217: Gate-Source voltage  | V_{GSS}  | +/-20  | V",
+    "L218: Drain current  | I_{D}  | 100  | A",
+    "L219: Power Dissipation  | P_{D}  | 180  | W",
+    "L223: Gate threshold voltage (Max)  | V_{th}  | -  | 2.5  | V",
+    "L224: Gate threshold voltage (Min)  | V_{th}  | -  | 1.5  | V",
+    "L225: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=4.5V  | 4.5  | mΩ",
+    "L226: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 2.3  | mΩ",
+    "L227: Input capacitance (Typ.)  | C_{iss}  | -  | 5490  | pF",
+    "L228: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 76  | nC",
+    "L33: 【18†Data sheet TK100S04N1L Data sheet/English[Jun,2020]PDF: 300KB】",
+    "L34: ",
+    "L35: 【19†Simulation Model PSpice Model[Jul,2023]ZIP: 42KB】"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14004&prodName=TK100S04N1L"
+}

@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK100L60W.html",
+  "title": "TK100L60W | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK100L60W.html)",
+  "indexed": "3 months ago",
+  "retrieved_at": "2026-12-14T02:01:15.050Z",
+  "rows": [
+    "L192: Toshiba Package Name  | 【66†TO-3P(L)】",
+    "L213: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L214: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L215: Drain current  | I_{D}  | 100  | A",
+    "L216: Power Dissipation  | P_{D}  | 797  | W",
+    "L220: Gate threshold voltage (Max)  | V_{th}  | -  | 3.7  | V",
+    "L221: Gate threshold voltage (Min)  | V_{th}  | -  | 2.7  | V",
+    "L222: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 18  | mΩ",
+    "L223: Input capacitance (Typ.)  | C_{iss}  | -  | 15000  | pF",
+    "L224: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 360  | nC",
+    "L33: 【18†Data sheet TK100L60W Data sheet/English[Dec,2013]PDF: 252KB】",
+    "L34: ",
+    "L35: 【19†Simulation Model PSpice Model[Feb,2022]ZIP: 45KB】"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=13695&prodName=TK100L60W"
+}

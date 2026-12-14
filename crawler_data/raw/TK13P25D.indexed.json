@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK13P25D.html",
+  "title": "TK13P25D | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK13P25D.html)",
+  "indexed": "last month",
+  "retrieved_at": "2026-12-14T02:00:46.996Z",
+  "rows": [
+    "L168: Toshiba Package Name  | 【58†DPAK】",
+    "L187: Drain-Source voltage  | V_{DSS}  | 250  | V",
+    "L188: Gate-Source voltage  | V_{GSS}  | +/-20  | V",
+    "L189: Drain current  | I_{D}  | 13  | A",
+    "L190: Power Dissipation  | P_{D}  | 96  | W",
+    "L194: Gate threshold voltage (Max)  | V_{th}  | -  | 3.5  | V",
+    "L195: Gate threshold voltage (Min)  | V_{th}  | -  | 1.5  | V",
+    "L196: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 250  | mΩ",
+    "L197: Input capacitance (Typ.)  | C_{iss}  | -  | 1100  | pF",
+    "L198: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 25  | nC",
+    "L224: Data sheet [Input] 【17†TK13P25D Data sheet/English】 【62†Image: PDF】PDF: 249KB",
+    "L225: ",
+    "L226: Jan,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=8364&prodName=TK13P25D"
+}

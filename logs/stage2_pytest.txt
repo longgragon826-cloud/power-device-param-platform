@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- D:\AI_Workspace\envs\rf-diag\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AI_Workspace\projects\power-fault-diagnosis
+plugins: anyio-4.16.0
+collecting ... collected 27 items
+
+tests/test_api.py::test_health_summary_and_device_search_pagination PASSED [  3%]
+tests/test_api.py::test_device_detail_contains_source_parameters_and_history PASSED [  7%]
+tests/test_api.py::test_crawler_logs_robots_and_idempotent_indexed_update PASSED [ 11%]
+tests/test_api.py::test_metrics_nasa_records_and_real_curves PASSED      [ 14%]
+tests/test_api.py::test_parameter_check_normal_warning_breakdown_unverifiable_and_demo PASSED [ 18%]
+tests/test_api.py::test_csv_exports_and_root_page_are_served PASSED      [ 22%]
+tests/test_api.py::test_crawler_default_and_concurrent_guard PASSED      [ 25%]
+tests/test_cleaner.py::test_converts_core_units_and_keeps_raw_values_and_conditions PASSED [ 29%]
+tests/test_cleaner.py::test_missing_values_are_null_and_never_imputed PASSED [ 33%]
+tests/test_cleaner.py::test_p_channel_negative_ratings_are_magnitudes_and_raw_text_is_preserved PASSED [ 37%]
+tests/test_cleaner.py::test_inconsistent_thresholds_and_nonpositive_ratings_fail_validation PASSED [ 40%]
+tests/test_cleaner.py::test_unit_conversion_has_stable_float_representation PASSED [ 44%]
+tests/test_db_manager.py::test_device_and_parameters_upsert_without_duplicates PASSED [ 48%]
+tests/test_db_manager.py::test_parameter_changes_are_recorded PASSED     [ 51%]
+tests/test_db_manager.py::test_float_cleanup_does_not_create_false_history_but_real_change_does PASSED [ 55%]
+tests/test_db_manager.py::test_crawl_log_and_test_record_upsert PASSED   [ 59%]
+tests/test_db_manager.py::test_export_csv_has_wide_and_long_device_data PASSED [ 62%]
+tests/test_db_manager.py::test_foreign_key_and_required_values PASSED    [ 66%]
+tests/test_parameter_check.py::test_exact_match_and_strict_condition_comparability PASSED [ 70%]
+tests/test_parameter_check.py::test_model_and_device_type_mismatch_are_unverifiable PASSED [ 74%]
+tests/test_parameter_check.py::test_ambiguous_manufacturer_invalid_bounds_and_nonfinite_measurement PASSED [ 77%]
+tests/test_parameter_check.py::test_nasa_import_upserts_and_exports PASSED [ 81%]
+tests/test_parameter_check.py::test_breakdown_is_a_one_sided_check_only_with_known_conditions PASSED [ 85%]
+tests/test_pipeline.py::test_denial_stops_all_requests PASSED            [ 88%]
+tests/test_pipeline.py::test_rules_and_retry PASSED                      [ 92%]
+tests/test_pipeline.py::test_html_entry_and_discovery PASSED             [ 96%]
+tests/test_pipeline.py::test_breakdown_and_invalid_units_are_not_ratings PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\envs\rf-diag\Lib\site-packages\fastapi\testclient.py:1
+  D:\AI_Workspace\envs\rf-diag\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 27 passed, 1 warning in 15.28s ========================

@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK080N60Z1.html",
+  "title": "TK080N60Z1 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK080N60Z1.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T01:59:11.845Z",
+  "rows": [
+    "L198: Toshiba Package Name  | 【68†TO-247】",
+    "L219: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L220: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L221: Drain current  | I_{D}  | 30  | A",
+    "L222: Power Dissipation  | P_{D}  | 211  | W",
+    "L226: Gate threshold voltage (Max)  | V_{th}  | -  | 4.0  | V",
+    "L227: Gate threshold voltage (Min)  | V_{th}  | -  | 3.0  | V",
+    "L228: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 80  | mΩ",
+    "L229: Input capacitance (Typ.)  | C_{iss}  | -  | 2510  | pF",
+    "L230: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 43  | nC",
+    "L268: Data sheet [Input] 【18†TK080N60Z1 Data sheet/English】 【74†Image: PDF】PDF: 557KB",
+    "L269: ",
+    "L270: Dec,2023 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=157126&prodName=TK080N60Z1"
+}

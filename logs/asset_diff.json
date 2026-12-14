@@ -1,0 +1,67 @@
+[
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\aging_trajectories.csv",
+    "Hash": "CA1E5C4220F6707F060B7C42748DEAC8F35F78DC31B531AEB4E255FC4C121398",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\hi_feature_ranking.csv",
+    "Hash": "79A9436051DA42C9B6076D952348BAB11C5874882778A3CCF106A75DDA976060",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\rul_eval_compare.csv",
+    "Hash": "F3C75D873B7B79560151C0366ABAA00BED2EA227AA41C14994E8AC641388CCCB",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\hi_trajectories.png",
+    "Hash": "8A21318FBAD7A63B33FBF06195B7DA60B304FE185327F563F4D1F17E90076557",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\rul_prediction_fan.png",
+    "Hash": "912CB3870AEB0046D354BA7C6AFA04B3645E6F29C9BA5BD6686086A531B55867",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\metrics.json",
+    "Hash": "EE883273AD9AF07D733E88D83BF2587EA8F4D75B3C786F4739E9E6CC1925CAE3",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\src\\analyze_rul.py",
+    "Hash": "1FC8399DF78EACBFF6F1A9A7D5B9F3DFE6928CA22B45CF1F9591315BAD3B13D6",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\src\\report.py",
+    "Hash": "233FFC160A26E8930E0629003F1A6DCF83FE07CE9385315963E0BC7C9E57C6F7",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\src\\data\\load_aging_mat.py",
+    "Hash": "CCAD451919C13D1DE32DE813BC4A837DB0C9A8753D34FF71124646122D04FA81",
+    "SideIndicator": "=>"
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\aging_trajectories.csv",
+    "Hash": "62E9E7D6D1DC7D9D792DC24290001298C010FEF4873B8D4F318AABF8096EDF36",
+    "SideIndicator": "<="
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\results\\metrics.json",
+    "Hash": "1C5A85724CC255CC229CD116A835494A4CBD8B11046A0C73CA0D3BB4311F08DE",
+    "SideIndicator": "<="
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\src\\report.py",
+    "Hash": "26D1F2FBB07217CF3980871EF314468A9E32215E4F947F714F2A7DFF53B87826",
+    "SideIndicator": "<="
+  },
+  {
+    "Path": "D:\\AI_Workspace\\projects\\power-fault-diagnosis\\src\\data\\load_aging_mat.py",
+    "Hash": "D497B74B85A065EE305E2054D09033976B0D5A7DBC10496B2CA5C91D802F6E04",
+    "SideIndicator": "<="
+  }
+]

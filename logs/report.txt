@@ -1,0 +1,20 @@
+=== Deliverable Verification ===
+Results dir: D:\AI_Workspace\projects\power-fault-diagnosis\results
+Missing files: None (all 25 deliverables present)
+[Task 1] Best Binary: XGBoost (class_weight) PR-AUC=0.8041+/-0.0395, Lift=23.72x
+[Task 1] Best Multiclass: XGBoost (smote) Macro-F1(6c)=0.6133+/-0.0245, Macro-F1(det5)=0.7360+/-0.0293
+[Task 1] Operating Point (5x cost): thr=0.6225, P=0.6675, R=0.7699
+[Task 1] SHAP top-5: ['Torque [Nm]', 'Tool wear [min]', 'Rotational speed [rpm]', 'Air temperature [K]', 'Process temperature [K]'] (>=4 folds: 5/5)
+[Task 2] Devices=45, CSVs=135, Shape=[45, 22], NaNs=0, Vth OOB=0
+[Task 2] Same-family MOSFET significant: 14 features
+[Task 2] All-new vs aged significant: 11 features
+[Task 3] Best GroupKFold-5: MLP (physics_coral) Acc=0.8280, Macro-F1=0.8186
+[Task 3] Extrap Light(10-20%): XGBoost (raw) Macro-F1=0.6478 | Overload(90-110%): MLP (raw) Macro-F1=0.7476
+[Task 3] Best Ordinal Severity: unordered_extratrees (Multiclass (Unordered)) Acc=0.7563, MAE=0.2688, QWK=0.8482
+[Task 4A] NASA Zero-Prior (same-family MOSFET): Robust_Mahalanobis_MinCovDet ROC-AUC=1.0000+/-0.0000, PR-AUC=1.0000, Recall@FPR<=5%=1.0000
+[Task 4B] AI4I Calibration ECE: Uncal=0.0205 -> Platt=0.0073, Isotonic=0.0075
+[Task 4C] Mondrian Conformal (alpha=0.05): FaultCov=0.9794, ManualReview=0.3209, AutoAcc=0.9062
+[Task 4D] Confident Learning Audit (Top-100): MF=1&no_mode=9/9 (100.0%, 100.0x lift)
+[Task 5A] Devices=5, Cycles=1106, Top PHM Feature=Vce_on (score=0.745, MK |Z|=11.80)
+[Task 5B] Selected HI=Single_Vce_on | Best LODO RUL=GPR_Online MAE=48.8c, RMSE=64.1c, RE=65.2%, a-l(20%)=12.5%, PICP90=43.8%
+[Task 5C] Early Warning Lead Time (cycles): min=80, median=145, max=385

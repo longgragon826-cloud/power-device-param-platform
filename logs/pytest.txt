@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- D:\AI_Workspace\envs\rf-diag\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AI_Workspace\projects\power-fault-diagnosis
+plugins: anyio-4.16.0
+collecting ... collected 18 items
+
+tests/test_cleaner.py::test_converts_core_units_and_keeps_raw_values_and_conditions PASSED [  5%]
+tests/test_cleaner.py::test_missing_values_are_null_and_never_imputed PASSED [ 11%]
+tests/test_cleaner.py::test_p_channel_negative_ratings_are_magnitudes_and_raw_text_is_preserved PASSED [ 16%]
+tests/test_cleaner.py::test_inconsistent_thresholds_and_nonpositive_ratings_fail_validation PASSED [ 22%]
+tests/test_db_manager.py::test_device_and_parameters_upsert_without_duplicates PASSED [ 27%]
+tests/test_db_manager.py::test_parameter_changes_are_recorded PASSED     [ 33%]
+tests/test_db_manager.py::test_crawl_log_and_test_record_upsert PASSED   [ 38%]
+tests/test_db_manager.py::test_export_csv_has_wide_and_long_device_data PASSED [ 44%]
+tests/test_db_manager.py::test_foreign_key_and_required_values PASSED    [ 50%]
+tests/test_parameter_check.py::test_exact_match_and_strict_condition_comparability PASSED [ 55%]
+tests/test_parameter_check.py::test_model_and_device_type_mismatch_are_unverifiable PASSED [ 61%]
+tests/test_parameter_check.py::test_ambiguous_manufacturer_invalid_bounds_and_nonfinite_measurement PASSED [ 66%]
+tests/test_parameter_check.py::test_nasa_import_upserts_and_exports PASSED [ 72%]
+tests/test_parameter_check.py::test_breakdown_is_a_one_sided_check_only_with_known_conditions PASSED [ 77%]
+tests/test_pipeline.py::test_denial_stops_all_requests PASSED            [ 83%]
+tests/test_pipeline.py::test_rules_and_retry PASSED                      [ 88%]
+tests/test_pipeline.py::test_html_entry_and_discovery PASSED             [ 94%]
+tests/test_pipeline.py::test_breakdown_and_invalid_units_are_not_ratings PASSED [100%]
+
+============================= 18 passed in 2.42s ==============================

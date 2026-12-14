@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK7P60W5.html",
+  "title": "TK7P60W5 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK7P60W5.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:01:59.913Z",
+  "rows": [
+    "L190: Toshiba Package Name  | 【67†DPAK】",
+    "L212: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L213: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L214: Drain current  | I_{D}  | 7.0  | A",
+    "L215: Power Dissipation  | P_{D}  | 60  | W",
+    "L219: Gate threshold voltage (Max)  | V_{th}  | -  | 4.5  | V",
+    "L220: Gate threshold voltage (Min)  | V_{th}  | -  | 3.0  | V",
+    "L221: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 670  | mΩ",
+    "L222: Input capacitance (Typ.)  | C_{iss}  | -  | 490  | pF",
+    "L223: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 16  | nC",
+    "L260: Data sheet [Input] 【18†TK7P60W5 Data sheet/English】 【73†Image: PDF】PDF: 248KB",
+    "L261: ",
+    "L262: Sep,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14494&prodName=TK7P60W5"
+}

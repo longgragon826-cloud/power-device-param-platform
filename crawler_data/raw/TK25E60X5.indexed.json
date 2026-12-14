@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK25E60X5.html",
+  "title": "TK25E60X5 | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK25E60X5.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:01:59.914Z",
+  "rows": [
+    "L187: Toshiba Package Name  | 【66†TO-220】",
+    "L208: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L209: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L210: Drain current  | I_{D}  | 25  | A",
+    "L211: Power Dissipation  | P_{D}  | 180  | W",
+    "L215: Gate threshold voltage (Max)  | V_{th}  | -  | 4.5  | V",
+    "L216: Gate threshold voltage (Min)  | V_{th}  | -  | 3.0  | V",
+    "L217: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 140  | mΩ",
+    "L218: Input capacitance (Typ.)  | C_{iss}  | -  | 2400  | pF",
+    "L219: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 60  | nC",
+    "L256: Data sheet [Input] 【18†TK25E60X5 Data sheet/English】 【72†Image: PDF】PDF: 391KB",
+    "L257: ",
+    "L258: Dec,2015 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=15556&prodName=TK25E60X5"
+}

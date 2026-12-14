@@ -1,0 +1,32 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK20A25D.html",
+  "title": "TK20A25D | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/12v-300v-mosfets/detail.TK20A25D.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T01:59:11.833Z",
+  "rows": [
+    "L184: Toshiba Package Name  | 【62†TO-220SIS】",
+    "L203: Drain-Source voltage  | V_{DSS}  | 250  | V",
+    "L204: Gate-Source voltage  | V_{GSS}  | +/-20  | V",
+    "L205: Drain current  | I_{D}  | 20  | A",
+    "L206: Power Dissipation  | P_{D}  | 45  | W",
+    "L210: Gate threshold voltage (Max)  | V_{th}  | -  | 3.5  | V",
+    "L211: Gate threshold voltage (Min)  | V_{th}  | -  | 1.5  | V",
+    "L212: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 100  | mΩ",
+    "L213: Input capacitance (Typ.)  | C_{iss}  | -  | 2550  | pF",
+    "L214: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 55  | nC",
+    "L240: Data sheet [Input] 【17†TK20A25D Data sheet/English】 【66†Image: PDF】PDF: 264KB",
+    "L241: ",
+    "L242: Jan,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=6798&prodName=TK20A25D",
+  "datasheet_evidence": {
+    "section": "6.1",
+    "lines": [
+      "L107@P2: 6.1. Static Characteristics (Ta = 25 unless otherwise specified)",
+      "L124@P2: VDS = 10 V, ID = 1 mA",
+      "L125@P2: VGS = 10 V, ID = 10 A"
+    ],
+    "temperature_unit": "°C",
+    "note": "PDF text extraction maps degree Celsius to a private-use glyph."
+  }
+}

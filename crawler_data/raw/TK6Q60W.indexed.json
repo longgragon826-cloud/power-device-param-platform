@@ -1,0 +1,22 @@
+{
+  "source_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK6Q60W.html",
+  "title": "TK6Q60W | Toshiba Electronic Devices & Storage Corporation | Asia-English (https://toshiba.semicon-storage.com/ap-en/semiconductor/product/mosfets/400v-900v-mosfets/detail.TK6Q60W.html)",
+  "indexed": "today",
+  "retrieved_at": "2026-12-14T02:01:55.454Z",
+  "rows": [
+    "L188: Toshiba Package Name  | 【63†IPAK】",
+    "L206: Drain-Source voltage  | V_{DSS}  | 600  | V",
+    "L207: Gate-Source voltage  | V_{GSS}  | +/-30  | V",
+    "L208: Drain current  | I_{D}  | 6.2  | A",
+    "L209: Power Dissipation  | P_{D}  | 60  | W",
+    "L213: Gate threshold voltage (Max)  | V_{th}  | -  | 3.7  | V",
+    "L214: Gate threshold voltage (Min)  | V_{th}  | -  | 2.7  | V",
+    "L215: Drain-Source on-resistance (Max)  | R_{DS(ON)}  | |V_{GS}|=10V  | 820  | mΩ",
+    "L216: Input capacitance (Typ.)  | C_{iss}  | -  | 390  | pF",
+    "L217: Total gate charge (Typ.)  | Q_{g}  | V_{GS}=10V  | 12  | nC",
+    "L243: Data sheet [Input] 【17†TK6Q60W Data sheet/English】 【67†Image: PDF】PDF: 266KB",
+    "L244: ",
+    "L245: Jan,2014 [Input]"
+  ],
+  "datasheet_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=13532&prodName=TK6Q60W"
+}
